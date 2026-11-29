@@ -31,15 +31,17 @@ Sou um **entusiasta de tecnologia**, formado em **Manutenção e Infraestrutura 
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 Estatísticas do GitHub (atualização automática)
+
+> Estes cards são dinâmicos e atualizam automaticamente conforme novos commits e contribuições.
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=agenteorelhas&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agenteorelhas&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=agenteorelhas&theme=tokyonight" alt="Estatísticas do GitHub de Guilherme" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=agenteorelhas&theme=tokyonight" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agenteorelhas&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=agenteorelhas&theme=tokyonight&utcOffset=-3" alt="Horário produtivo e sequência" />
 </p>
 
 <p align="center">
@@ -66,15 +68,15 @@ Sou um **entusiasta de tecnologia**, formado em **Manutenção e Infraestrutura 
 
 ---
 
-## 🌱 Sustentabilidade e tecnologia (ODS 12 e 13)
+## 🔐 Interesse principal: Cyber Security
 
-Tenho interesse em iniciativas que unam tecnologia e impacto positivo, especialmente em:
+Tenho direcionado meus estudos para **Segurança Cibernética**, com foco em:
 
-- ♻️ **Descarte correto de lixo eletrônico**
-- 🧩 **Consumo responsável de equipamentos** (ODS 12)
-- 🌍 **Ações com consciência climática** e redução de impactos (ODS 13)
+- 🛡️ **Boas práticas de segurança em aplicações web**
+- 🔍 **Análise de vulnerabilidades e prevenção de riscos**
+- 🧠 **Evolução contínua em segurança digital, redes e infraestrutura**
 
-Acredito que a tecnologia deve crescer junto com a responsabilidade socioambiental.
+Meu objetivo é atuar em projetos que valorizem proteção de dados, confiabilidade e prevenção de incidentes.
 
 ---
 

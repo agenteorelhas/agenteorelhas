@@ -1,40 +1,93 @@
-# 🐰 Profile
-
-Sou um **estudante entusiasta da tecnologia**, formado em **Manutenção e Infraestrutura de TI** e que está cursando **Ciências da Computação** na Univercidade de São Paulo (UNICID) e se especializando em Cyber Security.
-Detenho uma forte vontade de sempre aprender novas habilidades e aprimorar as que possuo
-
-## 📈 Estatísticas do GitHub  
-<div style="display: inline-block"><br>
-  <img src="https://raw.githubusercontent.com/agenteorelhas/agenteorelhas/output/snake.svg" alt="Snake animation" />
-</div>
-
-## 🔥 Streaks 
+<h1 align="center">Olá, eu sou Guilherme Reis Bispo 👋</h1>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agenteorelhas&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+(UNICID);Foco+em+Desenvolvimento+Web+e+Cyber+Security;Buscando+oportunidades+de+Est%C3%A1gio%2FJ%C3%BAnior+home-office+em+TI" alt="Typing SVG" />
 </p>
 
 ---
+
+## 🙋‍♂️ Sobre mim
+
+Sou um **entusiasta de tecnologia**, formado em **Manutenção e Infraestrutura de TI** e atualmente cursando **Ciência da Computação** na **Universidade Cidade de São Paulo (UNICID)**, com foco em evolução contínua na área de **Cyber Security** e **Desenvolvimento Web**.
+
+- 🎯 Em busca de oportunidades **Júnior/Estágio em TI (home-office)**
+- 📚 Sempre aprendendo e aprimorando habilidades técnicas
+- 🔐 Interesse em **Segurança Digital**, desenvolvimento de software e suporte técnico
+
 ---
 
-## 💻 Skills
-### Language & Tools  
+## 🧰 Stack principal
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,git,linux,windows" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" alt="JavaScript" />
 </p>
 
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=agenteorelhas&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agenteorelhas&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agenteorelhas&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/agenteorelhas/agenteorelhas/output/snake.svg" alt="Snake animation" />
+</p>
 
 ---
-## ☕ ​​Interests
 
-- 🔐 Segurança Digital  
-- 🛠 Suporte Técnico
-- 🎨 Web Design  
-- 🌐 Desenvolvimento Web  
-- 📱 Desenvolvimento de Software
+## 🚀 Projetos em destaque
+
+> Repositórios públicos reais do meu GitHub:
+
+- [**little-paw-coffee-github**](https://github.com/agenteorelhas/little-paw-coffee-github)  
+  Site do Little Paw Coffee publicado com GitHub Pages e CI/CD.
+
+- [**recircuito**](https://github.com/agenteorelhas/recircuito)  
+  Projeto web com página publicada em: https://agenteorelhas.github.io/recircuito/
+
+- [**CODE-OF-RESPECT**](https://github.com/agenteorelhas/CODE-OF-RESPECT)  
+  Projeto público no GitHub com foco em desenvolvimento web.
+
+- [**Furry-Web-Page**](https://github.com/agenteorelhas/Furry-Web-Page)  
+  Projeto front-end público com HTML/CSS.
 
 ---
-## 🤝 Meet Me  
 
-[![Linkedin Badge](https://img.shields.io/badge/-Guilherme_Reis_Bispo-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https:https://www.linkedin.com/in/guilherme-reis-bispo-7b8457317/)](https://www.linkedin.com/in/guilherme-reis-bispo-7b8457317/)  
-[![Gmail Badge](https://img.shields.io/badge/-guilhermework2442@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:guilhermework2442@gmail.com)](mailto:guilhermework2442@gmail.com)  
+## 🌱 Sustentabilidade e tecnologia (ODS 12 e 13)
+
+Tenho interesse em iniciativas que unam tecnologia e impacto positivo, especialmente em:
+
+- ♻️ **Descarte correto de lixo eletrônico**
+- 🧩 **Consumo responsável de equipamentos** (ODS 12)
+- 🌍 **Ações com consciência climática** e redução de impactos (ODS 13)
+
+Acredito que a tecnologia deve crescer junto com a responsabilidade socioambiental.
+
+---
+
+## 🤝 Contato
+
+<p align="left">
+  <a href="mailto:guiotako2442@gmail.com">
+    <img src="https://img.shields.io/badge/Email-guiotako2442%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/agenteorelhas">
+    <img src="https://img.shields.io/badge/GitHub-agenteorelhas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/guilherme-reis-bispo-7b8457317/">
+    <img src="https://img.shields.io/badge/LinkedIn-Guilherme%20Reis%20Bispo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
